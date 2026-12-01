@@ -4,6 +4,10 @@
 
 Built as part of an internship assignment to demonstrate modern Android development skills using **Kotlin** and **Jetpack Compose**.
 
+🌐 **[Try the live web demo](https://claude.ai/artifact/JR2XTC7WS6MBpD5WqTGY5Q)** — Home, map, charger/driver sheets, My Requests and Profile, right in your browser.
+
+📱 iOS version (SwiftUI): [kevint1108/IOS](https://github.com/kevint1108/IOS)
+
 ---
 
 ## 📱 Screenshots
