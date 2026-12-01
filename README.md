@@ -4,9 +4,11 @@
 
 Built as part of an internship assignment to demonstrate modern Android development skills using **Kotlin** and **Jetpack Compose**.
 
-🌐 **[Try the live web demo](https://claude.ai/artifact/JR2XTC7WS6MBpD5WqTGY5Q)** — Home, map, charger/driver sheets, My Requests and Profile, right in your browser.
+🌐 **[Try the live web demo](https://kevint1108.github.io/Mobile_application_Internship/)** — Home, map, charger/driver sheets, My Requests and Profile, right in your browser.
 
-📱 iOS version (SwiftUI): [kevint1108/IOS](https://github.com/kevint1108/IOS)
+The web demo is an HTML/CSS/JavaScript recreation with mock data and an illustrative map. It does not run the native Android app or connect to live booking, payment, or driver-dispatch services.
+
+📱 iOS version (SwiftUI): [iOS repository](https://github.com/kevint1108/Mobile-Application-Developer-Intern-EV-Buddy-Charge-IOS-)
 
 ---
 
